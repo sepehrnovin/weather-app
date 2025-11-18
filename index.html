@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>وب‌سایت هواشناسی</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body >
+    <div class="container">
+        <header>
+            <h1>هواشناسی</h1>
+            <div class="search-box">
+                <input type="text" class="cityInput" placeholder="نام شهر را وارد کنید...">
+                <button id="searchBtn" class="searchBtn">جستجو</button>
+            </div>
+        </header>
+        
+        <div id="loading" style="display: none;">
+            <p>در حال بارگذاری اطلاعات...</p>
+        </div>
+        <div id="error" class="error-message" style="display: none;"></div>
+
+        <main>
+            <section class="current-weather" id="currentWeather">
+                <p>برای شروع، نام یک شهر را جستجو کنید.</p>
+            </section>
+
+            <h2 class="forecast-title">پیش‌بینی ۵ روز آینده</h2>
+            <section class="forecast" id="forecast">
+                </section>
+        </main>
+
+
+    <script src="./fun.js"></script>
+</body>
+</html>
